@@ -1,0 +1,65 @@
+<html>
+   <head>
+      <script src="https://kit.fontawesome.com/bd52ede290.js" crossorigin="anonymous"></script>
+ <link rel="stylesheet" href="styles.css">
+   </head>
+   <body>
+      <div class="opacity"></div>
+  <div class="container">
+    <div class="calendar-container">
+      <div class="calendar-header">
+        <div class="nav-buttons">
+          <button class="nav-btn" id="prev-month"><i class="fas fa-chevron-left"></i></button>
+          <button class="nav-btn" id="next-month"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="month-year" id="month-year">September 2025</div>
+      </div>
+     
+      
+      <div class="weekdays">
+        <div class="weekday">Sun</div>
+        <div class="weekday">Mon</div>
+        <div class="weekday">Tue</div>
+        <div class="weekday">Wed</div>
+        <div class="weekday">Thu</div>
+        <div class="weekday">Fri</div>
+        <div class="weekday">Sat</div>
+      </div>
+      
+      <div class="days" id="days"></div>
+      
+      <div class="calendar-footer">
+        <button class="today-btn" id="today-btn"><i class="fas fa-calendar-day"></i> Today</button>
+        <div class="event-indicator" >
+          <i class="fas fa-circle" style="color: red; font-size: 0.6rem;"></i>
+          <span>Has events</span>
+        </div>
+      </div>
+    </div>
+
+  <div>
+    <div class="clock">
+      <span id="hours">00</span>
+<span>:</span>
+      <span id="minutes">00</span>
+<span>:</span>
+      <span id="seconds">00</span>
+      <span id="ampm"></span>
+    </div>
+    <br>
+    <div class="event-panel" id="event-panel">
+      <div class="event-header">
+        <div class="event-date" id="event-date">Select a date</div>
+        <i class="fas fa-calendar-alt event-icon"></i>
+      </div>
+      <div class="event-list" id="event-list">
+        <div class="no-events">Select a date with events to view them here</div>
+      </div>
+    </div>
+</div>
+  </div>
+  
+
+<script src="script.js"></script>
+   </body>
+</html>

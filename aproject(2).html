@@ -1,0 +1,290 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style(9).css">
+<link rel="stylesheet" href="style(14).css">
+<link rel="stylesheet" href="profile.css">
+<script src="profile.js" defer></script>
+
+<title></title>
+
+<script src="https://kit.fontawesome.com/bd52ede290.js" crossorigin="anonymous"></script>
+
+</head>
+<body class="player-page">
+<div class="container">
+
+
+   <li class="header">                                                    <!--fuck this hamburger icon-->
+<div class="button"><button class="menu" onclick="openmenu()"> <h2><i class="fa-solid fa-bars"></i></h2></button></div>
+<h2 class="logo"><a href="aproject(1).html"><img src="images/teto.png " alt=""><p>Toob</p></a></h2>
+       <div class="hambur1" id="overlay" onclick="closemenu()"></div>
+       <div class="searchbar">
+  <input type="text" placeholder="Search">
+  <button class="searchbtn" type="button" aria-label="Search">
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+  </button>
+</div>
+   </li>
+
+
+       <div class="hambur" id="offcanvas">
+        <div class="hamhead">
+            <button class="close menu" type="button" aria-label="Close menu">
+                <h2><i class="fa-solid fa-bars" aria-hidden="true"></i></h2>
+            </button>
+           <div class="imghead">
+                 <h2 class="logo">
+                     <a href="aproject(1).html"><img src="images/teto.png" alt=""><p>Toob</p></a>
+                 </h2>
+             </div>
+        </div>
+    
+
+        <ul>
+            <li class="listtext1"><a href="aproject(1).html" aria-label="Home"><i class="fa-regular fa-house"></i><span>Home</span></a></li>
+            <li class="listtext"><a href="aproject(5).html" aria-label="History"><i class="fa-solid fa-clock-rotate-left"></i><span>History</span></a></li>
+            <li class="listtext"><a href="aproject(6).html" aria-label="Liked"><i class="fa-solid fa-heart"></i><span>Liked</span></a></li>
+            <li class="listtext"><a href="aproject(7).html" aria-label="Saved"><i class="fa-solid fa-bookmark"></i><span>Saved</span></a></li>
+            <li class="listtext"><a href="feedback.html" aria-label="Feedback"><i class="fa-solid fa-clipboard-question"></i><span>Feedback</span></a></li>
+       </ul>
+       <div class="foot">
+        <div class="sideheader-settings" aria-label="Settings">
+            <button class="sideheader-setting-button" type="button" data-setting="light-mode" aria-pressed="false">
+                <i class="fa-solid fa-sun" aria-hidden="true"></i><span>Light mode</span>
+            </button>
+            <button class="sideheader-setting-button" type="button" data-setting="dynamic-thumbnails" aria-pressed="false">
+                <i class="fa-solid fa-film" aria-hidden="true"></i><span>Dynamic thumbnails</span>
+            </button>
+        </div>
+<p>@2026 idk the purpose of this</p>
+        </div>
+        </div>
+
+
+        <div class="main-video-container">
+            <video class="ambient-video" muted playsinline aria-hidden="true"></video>
+            <div class="video-player">
+            <video id="main-video" autoplay playsinline></video>
+            <div class="custom-controls">
+    <button id="play-pause" type="button" aria-label="Pause video" data-state="playing">
+        <i class="fa-solid fa-pause pause-icon" aria-hidden="true"></i>
+        <i class="fa-solid fa-play play-icon" aria-hidden="true"></i>
+    </button>
+    <input id="seek-bar" type="range" min="0" value="0" step="0.1" aria-label="Seek video">
+    <span id="time-display">0:00 / 0:00</span>
+    <button id="volume-toggle" type="button" aria-label="Mute video" aria-pressed="false" data-volume-level="high">
+        <i class="fa-solid fa-volume-xmark" data-volume-icon="muted" aria-hidden="true"></i>
+        <i class="fa-solid fa-volume-low" data-volume-icon="low" aria-hidden="true"></i>
+        <i class="fa-solid fa-volume" data-volume-icon="medium" aria-hidden="true"></i>
+        <i class="fa-solid fa-volume-high" data-volume-icon="high" aria-hidden="true"></i>
+    </button>
+    <input id="volume-slider" type="range" min="0" max="1" value="1" step="0.01" aria-label="Volume">
+    <button id="fullscreen-toggle" type="button" aria-label="Enter fullscreen" aria-pressed="false">
+        <i class="fa-solid fa-expand expand-icon" aria-hidden="true"></i>
+        <i class="fa-solid fa-compress compress-icon" aria-hidden="true"></i>
+    </button>
+</div>
+</div>
+<div class="under">
+            <h3 id="video-title"></h3>
+            <div class="channelicons">  
+                <div class="leftside">
+    <div class="channel">
+        <a href="">
+            <img id="channel-avatar" src="images/teto.png" alt="">
+            <div class="channeltext">
+                <li><h4 id="channel-name"></h4></li>
+                <li><h6 id="channel-subscribers"></h6></li>
+            </div>
+        </a>
+    </div> <!-- Close .channel before .sub -->
+    <button class="sub subscribe-button" type="button" aria-pressed="false" aria-label="Subscribe to this video">Subscribe</button>
+</div>
+            <div class="rightside">
+             <ul class="reaction-group">
+                <li class="video-like-control">
+                    <button type="button" class="reaction-button btnlike" aria-label="Like" aria-pressed="false">
+                        <span class="like-heart" aria-hidden="true">
+                            <span class="like-heart-outline"><i class="fa-regular fa-heart"></i></span>
+                            <span class="like-heart-filled"><i class="fa-solid fa-heart"></i></span>
+                            <span class="like-present">&#127873;</span>
+                            <i class="like-spark like-spark-one">✦</i>
+                            <i class="like-spark like-spark-two">✦</i>
+                            <i class="like-spark like-spark-three">✧</i>
+                            <i class="like-spark like-spark-four">✦</i>
+                        </span>
+                        <span class="video-like-count" id="video-like-count" aria-live="polite"></span>
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="reaction-button btnunlike" aria-label="Break heart" aria-pressed="false">
+                        <span class="like-heart" aria-hidden="true">
+                            <span class="heartbreak-outline"><i class="fa-regular fa-heart"></i></span>
+                            <span class="heartbreak-filled"><i class="fa-solid fa-heart-crack"></i></span>
+                            <span class="heartbreak-rock">&#129704;</span>
+                            <i class="heartbreak-smoke heartbreak-smoke-one"></i>
+                            <i class="heartbreak-smoke heartbreak-smoke-two"></i>
+                            <i class="heartbreak-smoke heartbreak-smoke-three"></i>
+                            <i class="heartbreak-smoke heartbreak-smoke-four"></i>
+                        </span>
+                    </button>
+                </li>
+             </ul>
+             <div><i class="fa-solid fa-share"></i><h5>Share</h5></div>
+             <button class="save-video-button" type="button" aria-label="Save video" aria-pressed="false"><i class="fa-regular fa-bookmark save-icon-unsaved" aria-hidden="true"></i><i class="fa-solid fa-bookmark save-icon-saved" aria-hidden="true"></i><span class="save-label">Save</span></button>
+             <button class="channelmenu" type="button" aria-label="More options" aria-haspopup="true" aria-expanded="false" aria-controls="theater-options-menu"><i class="fa-solid fa-ellipsis" aria-hidden="true"></i></button>
+             <div class="theater-options-menu" id="theater-options-menu" hidden>
+                 <button class="theater-mode-toggle" type="button" data-setting="theater-mode" aria-pressed="false">
+                     <i class="fa-solid fa-film" aria-hidden="true"></i><span>Disable theater mode</span>
+                 </button>
+             </div>
+            </div>    
+         </div>
+            <div class="desc">
+                <div class="desc-content" id="video-description">
+                <div class="deschead">
+                <li class="viewercount"><b><h5 id="video-views"></h5></b></li>
+                <li class="date"><b><h5 id="video-published"></h5></b></li>
+                <li class="hashtags"><h5><b id="video-tags"></b></h5></li>
+                </div>
+                <div class="description"><h5 id="video-description-text"></h5></div>
+                <div class="descchannel">
+                    <img src="" alt="">
+                </div> 
+                </div>
+                <button class="desc-toggle" type="button" aria-expanded="false" aria-controls="video-description"><h6>Show more</h6></button>
+            </div>
+            <div class="addcomment">
+                <form class="reply-form comment-form" aria-label="Add a comment">
+                    <div class="reply-composer">
+                        <img class="reply-avatar" src="images/teto.png" alt="Your profile">
+                        <textarea id="new-comment-text" rows="1" wrap="soft" placeholder="Write a comment" aria-label="Write a comment" required></textarea>
+                    </div>
+                    <div class="reply-emoji-picker" id="new-comment-emoji-picker" hidden>
+                        <button type="button" data-emoji="😀">😀</button>
+                        <button type="button" data-emoji="😂">😂</button>
+                        <button type="button" data-emoji="❤️">❤️</button>
+                        <button type="button" data-emoji="👍">👍</button>
+                    </div>
+                    <div class="reply-form-actions">
+                        <button class="reply-emoji-toggle" type="button" aria-label="Add emoji" aria-expanded="false" aria-controls="new-comment-emoji-picker">😊</button>
+                        <div class="reply-form-actions-right">
+                            <button class="reply-confirm" type="submit">Post comment</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <template id="comment-template">
+                <div class="comment">
+                    <div class="coomment"></div>
+                    <div class="cumment">
+                        <h6 class="name"></h6>
+                        <p class="comment-text"></p>
+                        <div class="commenticons">
+                            <ul class="reaction-group">
+                                <li>
+                                    <button type="button" class="reaction-button btnlike" aria-label="Like comment" aria-pressed="false">
+                                        <span class="like-heart" aria-hidden="true">
+                                            <span class="like-heart-outline"><i class="fa-regular fa-heart"></i></span>
+                                            <span class="like-heart-filled"><i class="fa-solid fa-heart"></i></span>
+                                            <span class="like-present">&#127873;</span>
+                                            <i class="like-spark like-spark-one">✦</i>
+                                            <i class="like-spark like-spark-two">✦</i>
+                                            <i class="like-spark like-spark-three">✧</i>
+                                            <i class="like-spark like-spark-four">✦</i>
+                                        </span>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button type="button" class="reaction-button btnunlike" aria-label="Break heart on comment" aria-pressed="false">
+                                        <span class="like-heart" aria-hidden="true">
+                                            <span class="heartbreak-outline"><i class="fa-regular fa-heart"></i></span>
+                                            <span class="heartbreak-filled"><i class="fa-solid fa-heart-crack"></i></span>
+                                            <span class="heartbreak-rock">&#129704;</span>
+                                            <i class="heartbreak-smoke heartbreak-smoke-one"></i>
+                                            <i class="heartbreak-smoke heartbreak-smoke-two"></i>
+                                            <i class="heartbreak-smoke heartbreak-smoke-three"></i>
+                                            <i class="heartbreak-smoke heartbreak-smoke-four"></i>
+                                        </span>
+                                    </button>
+                                </li>
+                            </ul>
+                            <button class="replymini" type="button" aria-expanded="false">Reply</button>
+                        </div>
+                        <form class="reply-form" hidden>
+                            <div class="reply-composer">
+                                <img class="reply-avatar" src="images/teto.png" alt="Your profile">
+                                <textarea rows="1" wrap="soft" placeholder="Write a reply" aria-label="Write a reply" required></textarea>
+                            </div>
+                            <div class="reply-emoji-picker" hidden>
+                                <button type="button" data-emoji="😀">😀</button>
+                                <button type="button" data-emoji="😂">😂</button>
+                                <button type="button" data-emoji="❤️">❤️</button>
+                                <button type="button" data-emoji="👍">👍</button>
+                            </div>
+                            <div class="reply-form-actions">
+                                <button class="reply-emoji-toggle" type="button" aria-label="Add emoji" aria-expanded="false">😊</button>
+                                <div class="reply-form-actions-right">
+                                    <button class="reply-cancel" type="button">Cancel</button>
+                                    <button class="reply-confirm" type="submit">Post reply</button>
+                                </div>
+                            </div>
+                        </form>
+                        <button class="reply-toggle" type="button" aria-expanded="false">Replies</button>
+                        <div class="replies-section" hidden>
+                            <h6>Replies</h6>
+                            <p class="no-replies" hidden>No replies yet.</p>
+                            <div class="replies-list"></div>
+                            <button class="replies-close" type="button">Close replies</button>
+                        </div>
+                    </div>
+                </div>
+            </template>
+</div>
+        </div>
+
+        <div class="right">
+        <div class="playlist-container" id="video-feed">
+            <div class="playlist-header">
+    <span>Playlist</span>
+    <button id="playlist-toggle" type="button" aria-label="Close playlist"
+            aria-expanded="true" aria-controls="playlist-items"></button>
+</div>
+
+
+<div class="playlist-items" id="playlist-items">
+            </div>
+        </div>
+
+
+        <div class="tag-wrap">
+    <div class="tag">
+        <ul class="tags" aria-label="Video tags">
+            <li><button type="button" value="all" aria-pressed="true">All</button></li>
+            <li><button type="button" value="yuri" aria-pressed="false">yuri</button></li>
+            <li><button type="button" value="yaoi" aria-pressed="false">yaoi</button></li>
+            <li><button type="button" value="bi" aria-pressed="false">bi</button></li>
+            <li><button type="button" value="relevant" aria-pressed="false">relevant</button></li>
+            <li><button type="button" value="i dont know" aria-pressed="false">i dont know</button></li>
+            <li><button type="button" value="3am" aria-pressed="false">3am</button></li>
+            <li><button type="button" value="GAY" aria-pressed="false">GAY</button></li>
+        </ul>
+    </div>
+    <div class="navbtn">
+        <button class="leftbtn" type="button"><i class="fas fa-chevron-left"></i></button>
+        <button class="rightbtn" type="button"><i class="fas fa-chevron-right"></i></button>
+    </div>
+</div>
+
+
+        <div class="rec"></div>
+    </div>
+
+
+
+    <script src="videos.js"></script>
+    <script src="aprojects.js" defer></script>
+</div>
+</body>
+</html>

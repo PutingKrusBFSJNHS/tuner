@@ -1,0 +1,439 @@
+ body{
+    margin:0;
+    padding:0;
+    height:auto;
+    width:auto;
+  }
+  .input{
+    width:450px;
+    height: 25px;
+    text-align: center;
+    color: red;
+    background-color: white;
+    border: solid black 1px;
+    border-radius: 5px;
+  }
+  .input::placeholder{
+    color: red;
+  }
+  .div1{
+    z-index: 6;
+    display:flex; 
+    justify-content:center;
+    align-items:center;
+    flex-direction:row;
+    width:auto;
+  top: 20px;
+  height: fit-content;
+  position: relative;
+  }
+input[type=radio]{
+   display: none;
+}
+.label {
+  cursor: pointer;
+ 
+}
+
+.label input {
+  position: absolute;
+  opacity: 0;
+ 
+}
+
+.label input + span {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #EF5350;
+  border-radius: 4px;
+   transition: 0.3s ease;
+   
+}
+
+.label:hover input + span {
+  background: #FF8A80;
+}
+
+.label input:checked + span {
+  background: #FF1744;
+  color: white;
+}
+
+.label input:focus-visible + span {
+  outline: 2px solid black;
+}
+.label1 {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.label1 input {
+  position: absolute;
+  opacity: 0;
+}
+
+.label1 input + span {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #EF5350;
+  border-radius: 4px;
+   transition: 0.3s ease;
+}
+
+.label1:hover input + span {
+  background: #FF8A80;
+}
+
+.label1 input:checked + span {
+  background: #FF1744;
+  color: white;
+}
+
+.label1 input:focus-visible + span {
+  outline: 2px solid black;
+}
+.shift{
+  display: flex;
+  gap: 16px;
+align-items: center;
+justify-content: center;
+}
+.shift1{
+position:absolute;
+left: 460px;
+  justify-self: baseline;
+}
+button[type=submit]{
+    width: 8em;
+  height: 3em;
+  border-radius: 10px;
+  border: 2px inset rgb(253, 4, 4);
+  background-color: rgb(240, 47, 47);
+  color: white;
+  transition: 0.3s ease;
+}
+button[type=submit]:hover{
+  transform: translateY(-5px);
+  box-shadow: 0px 5px rgba(241, 62, 116, 0.938);
+  cursor: pointer;
+}
+button[type=submit]:active{
+  transform: translateY(5px);
+  box-shadow: none;
+}
+
+* {
+
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+}
+section{
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+ background: linear-gradient(to bottom, white, #FF5252);
+}
+section .wave{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+
+
+}
+section .wave.wave1{
+  animation: animate 3s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 0.3s;
+ background: url(images/teto.png);
+ left: 200px;
+bottom: 325px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave15{
+  animation: spin 60s linear infinite ;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 0.3s;
+ background: url(images/sun.png);
+ left: 500px;
+bottom: 520px;
+width: 350px;
+height: 350px;
+background-size: 350px 350px;
+}
+section .wave.wave4{
+  animation: animate3 2.5s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 0.9s;
+ background: url(images/teto.png);
+ left: 1100px;
+bottom: 350px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave5{
+  animation: animate4 2.8s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 1s;
+ background: url(images/teto.png);
+ left: 1200px;
+bottom: 250px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave6{
+  animation: animate5 3.5s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 1.5s;
+ background: url(images/teto.png);
+ left: 1050px;
+bottom: 200px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave7{
+  animation: animate6 5s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 4s;
+ background: url(images/teto.png);
+ left: 1250px;
+bottom: 400px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave8{
+  animation: animate7 6s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 0.5s;
+ background: url(images/teto.png);
+ left: 50px;
+bottom: 150px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave9{
+  animation: animate8 2.2s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 0.1s;
+ background: url(images/teto.png);
+ left: 1225px;
+bottom: 125px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave10{
+  animation: animate9 4.5s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 4.5s;
+ background: url(images/teto.png);
+ left: 125px;
+bottom: 255px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave11{
+  animation: animate10 5s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 0s;
+ background: url(images/teto.png);
+ left: 250px;
+bottom: 150px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave12{
+  animation: animate11 5s linear infinite alternate;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 0s;
+ background: url(images/teto.png);
+ left: 75px;
+bottom: 400px;
+width: 50px;
+height: 50px;
+background-size: 50px 50px;
+}
+section .wave.wave2{
+  animation: animate2 45s linear infinite ;
+ z-index: 1;
+ opacity: 1;
+ animation-delay: 5;
+bottom: 90px;
+
+  background: url(images/wave2.png);
+    background-size:500px 100px ;
+}
+section .wave.wave3{
+  animation: animate12 30s linear infinite ;
+ z-index: 2;
+ opacity: 1;
+ animation-delay: -0s;
+bottom: 60px;
+  background: url(images/wave3.png);
+    background-size:500px 100px ;
+}
+section .wave.wave13{
+  animation: animate13 25s linear infinite ;
+ z-index: 3;
+ opacity: 1;
+ animation-delay: -4s;
+bottom: 30px;
+  background: url(images/wave4.png);
+    background-size:750px 100px ;
+}section .wave.wave14{
+  animation: animate14 20s linear infinite ;
+ z-index: 4;
+ opacity: 1;
+ animation-delay: -10s;
+bottom: 0px;
+  background: url(images/wave5.png);
+    background-size:1000px 100px ;
+}
+@keyframes animate{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate2{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate3{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate4{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate5{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate6{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate7{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate8{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate9{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate10{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate11{
+ 0%{
+  transform: translateY(0px);
+ }
+100% {
+  transform: translateY(-25px);
+ }
+}
+@keyframes animate2{
+  0%{
+    background-position-x:0 ;
+  }
+  100%{
+    background-position-x :-1000px ;
+  }
+}
+@keyframes animate12{
+  0%{
+    background-position-x:0 ;
+  }
+  100%{
+    background-position-x:-1000px ;
+  }
+}
+@keyframes animate13{
+  0%{
+    background-position-x:0 ;
+  }
+  100%{
+    background-position-x:-1000px ;
+  }
+}
+@keyframes animate14{
+  0%{
+    background-position-x:0 ;
+  }
+  100%{
+    background-position-x:-1000px ;
+  }
+}
+@keyframes spin{
+  to{
+    transform: rotate(360deg);
+  }
+}

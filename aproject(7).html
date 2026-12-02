@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style(8).css">
+    <link rel="stylesheet" href="style(11).css">
+    <link rel="stylesheet" href="style(14).css">
+    <link rel="stylesheet" href="profile.css">
+    <script src="profile.js" defer></script>
+    <title>Saved videos | Toob</title>
+    <script src="https://kit.fontawesome.com/bd52ede290.js" crossorigin="anonymous"></script>
+</head>
+<body class="header-only-page saved-videos-page">
+    <li class="home-header">
+        <div class="home-header-button">
+            <button class="home-menu-button" type="button" onclick="openHomeSideheader()" aria-label="Open menu">
+                <h2><i class="fa-solid fa-bars" aria-hidden="true"></i></h2>
+            </button>
+        </div>
+        <h2 class="home-logo">
+            <a href="aproject(1).html"><img src="images/teto.png" alt=""><p>Toob</p></a>
+        </h2>
+        <div class="searchbar">
+            <input type="text" placeholder="Search" aria-label="Search">
+            <button class="searchbtn" type="button" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+        </div>
+    </li>
+    <div class="home-sideheader" id="home-sideheader">
+        <div class="home-sideheader-head">
+            <button class="home-menu-button home-sideheader-close" type="button" aria-label="Close menu">
+                <h2><i class="fa-solid fa-bars" aria-hidden="true"></i></h2>
+            </button>
+            <div class="imghead">
+                <h2 class="home-logo">
+                    <a href="aproject(1).html"><img src="images/teto.png" alt=""><p>Toob</p></a>
+                </h2>
+            </div>
+        </div>
+        <ul>
+            <li class="listtext1"><a href="aproject(1).html" aria-label="Home" title="Home"><i class="fa-regular fa-house" aria-hidden="true"></i><span>Home</span></a></li>
+            <li class="listtext"><a href="aproject(5).html" aria-label="History" title="History"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i><span>History</span></a></li>
+            <li class="listtext"><a href="aproject(6).html" aria-label="Liked" title="Liked"><i class="fa-solid fa-heart" aria-hidden="true"></i><span>Liked</span></a></li>
+            <li class="listtext"><a href="aproject(7).html" aria-label="Saved" title="Saved"><i class="fa-solid fa-bookmark" aria-hidden="true"></i><span>Saved</span></a></li>
+            <li class="listtext"><a href="feedback.html" aria-label="Feedback" title="Feedback"><i class="fa-solid fa-clipboard-question" aria-hidden="true"></i><span>Feedback</span></a></li>
+        </ul>
+        <div class="home-sideheader-foot">
+            <div class="sideheader-settings" aria-label="Settings">
+                <button class="sideheader-setting-button" type="button" data-setting="light-mode" aria-pressed="false">
+                    <i class="fa-solid fa-sun" aria-hidden="true"></i><span>Light mode</span>
+                </button>
+                <button class="sideheader-setting-button" type="button" data-setting="dynamic-thumbnails" aria-pressed="false">
+                    <i class="fa-solid fa-film" aria-hidden="true"></i><span>Dynamic thumbnails</span>
+                </button>
+            </div>
+            <p>@2026 idk the purpose of this</p>
+        </div>
+    </div>
+    <div class="maincontent" aria-label="Saved videos"></div>
+    <script src="videos.js"></script>
+    <script src="aprojects.js" defer></script>
+</body>
+</html>

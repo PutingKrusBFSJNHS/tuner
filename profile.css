@@ -1,0 +1,107 @@
+.profile-menu-wrap {
+    position: fixed;
+    top: 8px;
+    right: 10px;
+    z-index: 10000;
+}
+
+.profile-button {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    overflow: hidden;
+    place-items: center;
+    border: 2px solid #777;
+    border-radius: 50%;
+    background: #2f2f2f;
+    cursor: pointer;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.profile-button:hover,
+.profile-button[aria-expanded="true"] {
+    border-color: #fff;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.24);
+}
+
+.profile-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 260px;
+    padding: 14px;
+    border: 1px solid #555;
+    border-radius: 12px;
+    background: #202020;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    color: #fff;
+    font: 14px/1.4 system-ui, sans-serif;
+}
+
+.profile-menu[hidden] {
+    display: none;
+}
+
+.profile-menu-heading {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.profile-field {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.profile-name-input {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background: #111;
+    color: #fff;
+    font: inherit;
+}
+
+.profile-upload-button {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.profile-upload-button:hover {
+    background: #303030;
+}
+
+.profile-image-upload {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.profile-status {
+    margin: 8px 0 0;
+    color: #ffb4a9;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 640px) {
+    .profile-menu-wrap {
+        top: 6px;
+        right: 10px;
+    }
+}

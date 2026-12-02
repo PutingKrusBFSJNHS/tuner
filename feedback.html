@@ -1,0 +1,256 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+       *{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+       }
+       .wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center; 
+  align-items: center;    
+  height: 100vh;    
+  gap: 5em;   
+background-color: rgba(44, 44, 44, 0.425);
+}
+        body{
+            margin: 0;    
+            background-color: #ffead3;    
+            padding: 0;
+        }
+
+
+.info-img { position: relative;
+    bottom:30px;
+    width: 15em;
+    border: 1px solid black;
+    height: 20em;
+    object-fit: contain;
+    border-radius: 4%;
+    background-color: rgb(137, 142, 146);
+}
+
+
+.info-img img{
+height: 100%;
+width: 100%;
+    object-fit: contain;
+    
+}
+.foot{
+    position: absolute;
+    width: 100%;
+    height: 3em;
+    bottom: 0;
+    padding: 0;
+}
+.text{
+    text-shadow: 2px 2px black;
+    color: white;
+    width: 40em;
+    height: 25em;
+    background-color: #FF5252;
+    border-radius: 2%;
+    padding: 10px;
+    box-shadow: -10px 10px 5px #754646;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    font-size: xx-large;
+    list-style-type: none;
+
+}
+.title a{
+    color: white;
+    text-decoration: none;
+}
+.title a:hover{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    text-shadow: none;
+}
+.main-title{
+    font-size: x-large;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+.head{
+    list-style-type: lower-alpha;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+h1 a{
+    text-decoration: underline;
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-size: xx-large;
+}
+h1 a:hover{
+    color: black;
+    text-shadow: none;
+}
+h3{
+    margin-block: 0px ;
+    color: white;
+    justify-content: center;
+    display: flex;
+}
+h2{
+    margin-block: 0px;
+    display: flex;
+    justify-content: center;
+}
+.header{
+    position: absolute;
+    top: 0;
+    display: flex;
+    list-style: none;
+margin: 0;
+   background-color: #c53432;
+   width: 100%;
+   justify-content: baseline;
+   padding: 0;
+   padding-left: 50px;
+   border-right: 1px solid white;
+}
+.header li a{
+    display: block;
+    color: white;
+    padding: 20px 60px;
+    text-decoration: none;
+    border-right: #dd3b39 solid 1px;
+    transition: 0.2s ease;
+}
+.first{
+    border-left: #dd3b39 solid 1px;
+}
+.header li a:hover{
+background-color: #FF1744;
+text-shadow: 2px 2px 5px rgba(248, 188, 188, 0.993);
+
+}
+
+.header  a img {
+    padding-top: 2px;
+width:50px;
+height:auto;
+object-fit: contain;
+padding-right: 25px;
+}
+.header a img:hover{
+    background-color: #c53432;
+}
+.info-info{
+list-style-type: none;
+border: 1px solid black;
+background-color: #EF5350;
+}
+.info-info a{
+    text-decoration: none;
+    color: rgb(252, 252, 252);
+      transition: 0.2s ease;
+}
+.info-info a:hover{
+    text-shadow: 2px 2px rgb(253, 0, 118);
+    text-decoration: underline;
+}
+.foot{
+    background-color:#fF5252 ;
+}
+h1{
+  font-size: xx-large;
+}
+@media (max-width: 640px) {
+    .wrapper {
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 1.5rem;
+        height: auto;
+        min-height: 100vh;
+        padding: 5rem 1rem 2rem;
+    }
+
+    .header {
+        position: fixed;
+        left: 0;
+        z-index: 2;
+        box-sizing: border-box;
+        justify-content: flex-start;
+        gap: 0;
+        overflow-x: auto;
+        padding: 0 6px;
+        white-space: nowrap;
+    }
+
+    .header li a {
+        padding: 14px 8px;
+        font-size: 0.8rem;
+    }
+
+    .header > a {
+        flex: 0 0 auto;
+    }
+
+    .header > a img {
+        width: 32px;
+        height: auto;
+        padding: 0 4px 0 0;
+    }
+
+    .text {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 40em;
+        height: auto;
+        padding: 1rem;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    h1 a {
+        font-size: 1.6rem;
+    }
+}
+        </style>
+    </head>
+    <body>
+        
+    <div class="wrapper">
+
+      <ul class="header">
+        <a href="home.html"><img src="images/teto.png " alt=""></a>
+        <li class="first"><a href="directory.html">Directory</a></li>
+        <li><a href="AO3.html">Poems</a></li>
+        <li><a href="songs.html">Songs</a></li>
+        <li><a href="">Feedback</a></li>
+   </ul>
+
+<div class="text">
+  <li class="title"><a href="https://github.com/ntrable">@NTRable.github</a></li><br>
+  <li class="main-title">follow me!!. maybe...</li>
+  <li class="main-title">or dont</li>
+<br>
+  <h2>here is the  calander</h2>
+  <h2>IDK where else to put it to make it coherent</h2>
+
+<h1><a href="calander.html">Click Here</a></h1>
+
+<br><br>
+  <h3>if you liked it.</h3>
+  <h3> pls give me money</h3>
+</div>
+
+ 
+
+
+ </div>
+
+    </body>
+</html>
